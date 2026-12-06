@@ -1,0 +1,2 @@
+# ReVIctory
+Install ReVIctory launcher.
